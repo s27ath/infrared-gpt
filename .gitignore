@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+
+# Vector database (user-generated)
+.chroma/
+
+# LLM model weights (too large for git)
+models/
+
+# Private documents
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env files
+.env
